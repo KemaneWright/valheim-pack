@@ -1,5 +1,5 @@
 {
-  "pack_version": "2026.10.02",
+  "pack_version": "2026.10.04",
   "game": "valheim",
   "manifest_url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/manifest.json",
   "bepinex": {
@@ -294,8 +294,8 @@
     {
       "namespace": "shudnal",
       "name": "ConditionalConfigSync",
-      "version": "1.0.9",
-      "url": "https://thunderstore.io/package/download/shudnal/ConditionalConfigSync/1.0.9/"
+      "version": "1.0.10",
+      "url": "https://thunderstore.io/package/download/shudnal/ConditionalConfigSync/1.0.10/"
     }
   ],
   "configs": [
