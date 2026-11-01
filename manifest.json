@@ -1,31 +1,31 @@
 {
-  "pack_version": "2026.10.04",
+  "pack_version": "2026.11.01",
   "game": "valheim",
   "manifest_url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/manifest.json",
   "bepinex": {
     "namespace": "denikson",
     "name": "BepInExPack_Valheim",
-    "version": "5.4.2351",
-    "url": "https://thunderstore.io/package/download/denikson/BepInExPack_Valheim/5.4.2351/"
+    "version": "5.4.2360",
+    "url": "https://thunderstore.io/package/download/denikson/BepInExPack_Valheim/5.4.2360/"
   },
   "mods": [
     {
       "namespace": "Advize",
       "name": "PlantEasily",
-      "version": "2.2.2",
-      "url": "https://thunderstore.io/package/download/Advize/PlantEasily/2.2.2/"
+      "version": "2.3.1",
+      "url": "https://thunderstore.io/package/download/Advize/PlantEasily/2.3.1/"
     },
     {
       "namespace": "Advize",
       "name": "PlantEverything",
-      "version": "1.21.3",
-      "url": "https://thunderstore.io/package/download/Advize/PlantEverything/1.21.3/"
+      "version": "1.21.4",
+      "url": "https://thunderstore.io/package/download/Advize/PlantEverything/1.21.4/"
     },
     {
       "namespace": "Azumatt",
       "name": "AAA_Crafting",
-      "version": "2.1.11",
-      "url": "https://cdn.hexium.gg/upload/218/2.1.11.zip"
+      "version": "2.1.12",
+      "url": "https://cdn.hexium.gg/upload/218/2.1.12.zip"
     },
     {
       "namespace": "Azumatt",
@@ -42,8 +42,8 @@
     {
       "namespace": "Azumatt",
       "name": "AzuCraftyBoxes",
-      "version": "1.8.27",
-      "url": "https://cdn.hexium.gg/upload/48/1.8.27.zip"
+      "version": "1.8.28",
+      "url": "https://cdn.hexium.gg/upload/48/1.8.28.zip"
     },
     {
       "namespace": "Azumatt",
@@ -78,8 +78,8 @@
     {
       "namespace": "BetterUI_ForeverMaintained",
       "name": "BetterUI_ForeverMaintained",
-      "version": "2.5.13",
-      "url": "https://cdn.hexium.gg/upload/931/2.5.13.zip"
+      "version": "2.5.14",
+      "url": "https://cdn.hexium.gg/upload/931/2.5.14.zip"
     },
     {
       "namespace": "CyberFire",
@@ -90,14 +90,14 @@
     {
       "namespace": "DrummerCraig",
       "name": "ShaderHelperForMac",
-      "version": "3.4.9",
-      "url": "https://thunderstore.io/package/download/DrummerCraig/ShaderHelperForMac/3.4.9/"
+      "version": "4.0.1",
+      "url": "https://thunderstore.io/package/download/DrummerCraig/ShaderHelperForMac/4.0.1/"
     },
     {
       "namespace": "Goldenrevolver",
       "name": "Quick_Stack_Store_Sort_Trash_Restock",
-      "version": "1.4.15",
-      "url": "https://thunderstore.io/package/download/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/1.4.15/"
+      "version": "1.4.16",
+      "url": "https://thunderstore.io/package/download/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/1.4.16/"
     },
     {
       "namespace": "MSchmoecker",
@@ -114,14 +114,14 @@
     {
       "namespace": "RandyKnapp",
       "name": "EpicLoot",
-      "version": "0.14.13",
-      "url": "https://thunderstore.io/package/download/RandyKnapp/EpicLoot/0.14.13/"
+      "version": "0.15.6",
+      "url": "https://thunderstore.io/package/download/RandyKnapp/EpicLoot/0.15.6/"
     },
     {
       "namespace": "RandyKnapp",
       "name": "EquipmentAndQuickSlots",
-      "version": "3.1.3",
-      "url": "https://thunderstore.io/package/download/RandyKnapp/EquipmentAndQuickSlots/3.1.3/"
+      "version": "3.2.0",
+      "url": "https://thunderstore.io/package/download/RandyKnapp/EquipmentAndQuickSlots/3.2.0/"
     },
     {
       "namespace": "RandyKnapp",
@@ -150,8 +150,8 @@
     {
       "namespace": "Smoothbrain",
       "name": "CreatureLevelAndLootControl",
-      "version": "5.0.6",
-      "url": "https://cdn.hexium.gg/upload/342/5.0.6.zip"
+      "version": "5.0.7",
+      "url": "https://cdn.hexium.gg/upload/342/5.0.7.zip"
     },
     {
       "namespace": "Smoothbrain",
@@ -258,14 +258,14 @@
     {
       "namespace": "blacks7ar",
       "name": "LazyVikings",
-      "version": "1.2.4",
-      "url": "https://thunderstore.io/package/download/blacks7ar/LazyVikings/1.2.4/"
+      "version": "1.2.5",
+      "url": "https://thunderstore.io/package/download/blacks7ar/LazyVikings/1.2.5/"
     },
     {
       "namespace": "momos3939",
       "name": "ValheimLegends",
-      "version": "0.7.12",
-      "url": "https://thunderstore.io/package/download/momos3939/ValheimLegends/0.7.12/"
+      "version": "0.7.13",
+      "url": "https://thunderstore.io/package/download/momos3939/ValheimLegends/0.7.13/"
     },
     {
       "namespace": "shudnal",
@@ -294,8 +294,8 @@
     {
       "namespace": "shudnal",
       "name": "ConditionalConfigSync",
-      "version": "1.0.10",
-      "url": "https://thunderstore.io/package/download/shudnal/ConditionalConfigSync/1.0.10/"
+      "version": "1.0.11",
+      "url": "https://thunderstore.io/package/download/shudnal/ConditionalConfigSync/1.0.11/"
     }
   ],
   "configs": [
