@@ -1,0 +1,76 @@
+{
+  "TargetFile": "legendaries.json",
+  "Author": "Midgard",
+  "Patches": [
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'AutoMead')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'AvoidDamageTakenLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'InstantMead')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'LifeStealLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyArmorLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyAttackSpeedLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyBlockPowerLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyDamageLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyEitrRegenLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyHealthRegenLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyMovementSpeedLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyParryLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    },
+    {
+      "Path": "$.LegendaryItems[*].GuaranteedMagicEffects[?(@.Type == 'ModifyStaminaRegenLowHealth')]",
+      "Action": "Remove",
+      "Require": false
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "TargetFile": "enchantingupgrades.json",
+  "Author": "Midgard",
+  "Patches": [
+    {
+      "Path": "$.DefaultFeatureLevels.Sacrifice",
+      "Action": "Overwrite",
+      "Value": 7,
+      "Require": true
+    },
+    {
+      "Path": "$.DefaultFeatureLevels.Enchant",
+      "Action": "Overwrite",
+      "Value": 7,
+      "Require": true
+    },
+    {
+      "Path": "$.DefaultFeatureLevels.Augment",
+      "Action": "Overwrite",
+      "Value": 7,
+      "Require": true
+    },
+    {
+      "Path": "$.DefaultFeatureLevels.Disenchant",
+      "Action": "Overwrite",
+      "Value": 7,
+      "Require": true
+    },
+    {
+      "Path": "$.DefaultFeatureLevels.Rune",
+      "Action": "Overwrite",
+      "Value": 7,
+      "Require": true
+    },
+    {
+      "Path": "$.DefaultFeatureLevels.ConvertMaterials",
+      "Action": "Overwrite",
+      "Value": 3,
+      "Require": true
+    },
+    {
+      "Path": "$.MaximumFeatureLevels.ConvertMaterials",
+      "Action": "Overwrite",
+      "Value": 3,
+      "Require": true
+    },
+    {
+      "Path": "$.UpgradeValues.Enchant",
+      "Action": "Overwrite",
+      "Value": [
+        [
+          98,
+          -18
+        ],
+        [
+          98,
+          -18
+        ],
+        [
+          98,
+          -18
+        ],
+        [
+          98,
+          -18
+        ],
+        [
+          98,
+          -18
+        ],
+        [
+          98,
+          -18
+        ],
+        [
+          98,
+          -18
+        ],
+        [
+          98,
+          -18
+        ]
+      ],
+      "Require": true
+    },
+    {
+      "Path": "$.UpgradeValues.Disenchant",
+      "Action": "Overwrite",
+      "Value": [
+        [
+          100,
+          0
+        ],
+        [
+          100,
+          0
+        ],
+        [
+          100,
+          0
+        ],
+        [
+          100,
+          1
+        ],
+        [
+          100,
+          2
+        ],
+        [
+          100,
+          3
+        ],
+        [
+          100,
+          4
+        ],
+        [
+          100,
+          5
+        ]
+      ],
+      "Require": true
+    },
+    {
+      "Path": "$.UpgradeValues.Sacrifice",
+      "Action": "Overwrite",
+      "Value": [
+        [
+          0,
+          100
+        ],
+        [
+          0,
+          102
+        ],
+        [
+          0,
+          104
+        ],
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          108
+        ],
+        [
+          0,
+          110
+        ],
+        [
+          0,
+          112
+        ],
+        [
+          0,
+          114
+        ]
+      ],
+      "Require": true
+    }
+  ]
+}

@@ -296,7 +296,7 @@
     {
       "path": "BepInEx/config/Azumatt.AzuAntiArthriticCrafting.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/Azumatt.AzuAntiArthriticCrafting.cfg",
-      "sha256": "02c21f2ba72876fad825b8ea9a17d5b73a4509c88d562666a7478d9f2018cba2"
+      "sha256": "a5792eddea13175e16a05e7092299b4e5697570d3ef81b7e88e9565b0d5785f4"
     },
     {
       "path": "BepInEx/config/Azumatt.AzuClock.cfg",
@@ -311,7 +311,7 @@
     {
       "path": "BepInEx/config/Azumatt.AzuCraftyBoxes.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/Azumatt.AzuCraftyBoxes.cfg",
-      "sha256": "2a29677df23b451129907e7f6551fc2b6c683470d2094d433e70ecf6fb482736"
+      "sha256": "01723f69616467d3b68f29ab896fff0e944cf653cf63987e2dbccab46e1b2b49"
     },
     {
       "path": "BepInEx/config/Azumatt.AzuCraftyBoxes.yml",
@@ -321,7 +321,7 @@
     {
       "path": "BepInEx/config/Azumatt.AzuWearNTearPatches.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/Azumatt.AzuWearNTearPatches.cfg",
-      "sha256": "146e7732b9c0125bd6fbe5023123f30f5b7e35be54154f98d567988cbedc28e1"
+      "sha256": "8239d095fdc641052e3a0de4c861110c9738d0975b79f14c96370d3259d87ffe"
     },
     {
       "path": "BepInEx/config/Azumatt.AzuWorkbenchTweaks.cfg",
@@ -352,81 +352,6 @@
       "path": "BepInEx/config/CreatureConfig.yml",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/CreatureConfig.yml",
       "sha256": "38e248ec8b3121f3f5d314c0a42952ce3ca1dba54845023be97263e3101b4327"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/abilities.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/abilities.json",
-      "sha256": "95f32eb0f8fb1cb859ee53ff8ea3d4399c1e2e81dc9430b1b1e1b5e22a72fadd"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/adventuredata.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/adventuredata.json",
-      "sha256": "cdd001733f5b82049b38d240b5c329eab5da044e9e6ebea92ab0bd5f5d0462f6"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/biomedata.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/biomedata.json",
-      "sha256": "2d6225d50b1f0a31220a0ee026f9a8208eaf0ad2fdb192c3731c781a2ccfd0ac"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/enchantcosts.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/enchantcosts.json",
-      "sha256": "a23797ed3d08251b79a47790882bc730ca82551d18020d0e5190ac59ed7e1af8"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/enchantingupgrades.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/enchantingupgrades.json",
-      "sha256": "e379127690d995a43229e94866d5623a965eb1dbf391f17a573087f7ba156749"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/iteminfo.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/iteminfo.json",
-      "sha256": "c956938354d0f6d99d0de4a30826922c9cd4425ceda7592e83644be4dde96de9"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/itemnames.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/itemnames.json",
-      "sha256": "e0a3fa5c50e7a238321fdbe7337e7e1b7578d70b13f2b35e633e9041b30ecb7c"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/itemsorter.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/itemsorter.json",
-      "sha256": "b99250a960a25b6755365ee683b8fd56d4297b386669e666f9d495cba26033aa"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/legendaries.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/legendaries.json",
-      "sha256": "186842ad3b15c9d638fe525e0a565c36a951d4e646bb9378a624c6e071d4c362"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/loottables.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/loottables.json",
-      "sha256": "6bbc2534bc4e7d9a200d5af7ed3ae0857a67a8a99993b79287409ea91f652ef1"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/magiceffects.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/magiceffects.json",
-      "sha256": "0184385853afd26ca0de8dd4e5bc0673b7ab522064327fde54c8324c9588c84b"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/materialconversions.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/materialconversions.json",
-      "sha256": "4a60aba852471e0b285ac42ca638216fae6ee03ccc64f871bb1f7b2cbc714d3a"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/recipes.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/recipes.json",
-      "sha256": "a9934f4abefc5d2fbb786497251eeabdc2b2efa07992b84a01a23da80c764fcc"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/shardstoneconversions.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/shardstoneconversions.json",
-      "sha256": "6470a8b2a170d8ef9d7fbf8b178d3d2838fe642dfcb4038ba34a99ba4fba3d60"
-    },
-    {
-      "path": "BepInEx/config/EpicLoot/baseconfig/shardstones.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig/shardstones.json",
-      "sha256": "021e9bab3eff9ac7291a7a2c9b753ff5fd6c047753dc5af3845189055e1010ff"
     },
     {
       "path": "BepInEx/config/EpicLoot/baseconfig-backup/pre-0.14.5_20260913-190810/abilities.json",
@@ -479,9 +404,39 @@
       "sha256": "4a60aba852471e0b285ac42ca638216fae6ee03ccc64f871bb1f7b2cbc714d3a"
     },
     {
-      "path": "BepInEx/config/EpicLoot/configstate.json",
-      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/configstate.json",
-      "sha256": "095efa68ef45226b268c724e0a92c3f1f6364f1c1a89eae76119fd52415f1019"
+      "path": "BepInEx/config/EpicLoot/baseconfig-backup/pre-0.15.6_20261101-012758/loottables.json",
+      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig-backup/pre-0.15.6_20261101-012758/loottables.json",
+      "sha256": "6bbc2534bc4e7d9a200d5af7ed3ae0857a67a8a99993b79287409ea91f652ef1"
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig-backup/pre-0.15.6_20261101-013530/loottables.json",
+      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig-backup/pre-0.15.6_20261101-013530/loottables.json",
+      "sha256": "6bbc2534bc4e7d9a200d5af7ed3ae0857a67a8a99993b79287409ea91f652ef1"
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig-backup/pre-0.16.0_20261128-175552/loottables.json",
+      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/baseconfig-backup/pre-0.16.0_20261128-175552/loottables.json",
+      "sha256": "6bbc2534bc4e7d9a200d5af7ed3ae0857a67a8a99993b79287409ea91f652ef1"
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/patches/midgard-enchantcosts.json",
+      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/patches/midgard-enchantcosts.json",
+      "sha256": "13216cb23c3113f5fbe73366af0d181449dd7fee551c2f01d24966b363c6b7f5"
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/patches/midgard-enchantingupgrades.json",
+      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/patches/midgard-enchantingupgrades.json",
+      "sha256": "f23ec9275d21434b7b289576c1ff743f4e1e0432cc9f794b40ff2ccbcf27b254"
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/patches/midgard-legendaries.json",
+      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/patches/midgard-legendaries.json",
+      "sha256": "9ee1ba68ea76e577e7a47551cbf6aa0c923198ed0451860bc258a46b3ae79030"
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/patches/midgard-magiceffects.json",
+      "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/EpicLoot/patches/midgard-magiceffects.json",
+      "sha256": "a5a8e12fcd493f12533851a6361646a03f379ea9f7100e46a94314283d412db2"
     },
     {
       "path": "BepInEx/config/ItemConfig.yml",
@@ -491,7 +446,7 @@
     {
       "path": "BepInEx/config/MK_BetterUI.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/MK_BetterUI.cfg",
-      "sha256": "5fe67b3496c465d9289566787b1e09880ff28e638d59e1d51c72b1880893cbf0"
+      "sha256": "3bf422b490652c35d37179474b5f10377e3f007b8ea193b390d6010dcb5218ba"
     },
     {
       "path": "BepInEx/config/TastyChickenLegs.LongerDays.cfg",
@@ -501,7 +456,7 @@
     {
       "path": "BepInEx/config/ValheimLegends.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/ValheimLegends.cfg",
-      "sha256": "d9c36dd6f3b9f6944680e168ea40a7cb113d57f0477f5da18442795c007a9096"
+      "sha256": "74111e87080a71350f217032a1f5df9d5cc23d3d73fb7ec2591ae5a97dbdcad6"
     },
     {
       "path": "BepInEx/config/WackyMole.Hearthstone.cfg",
@@ -516,12 +471,12 @@
     {
       "path": "BepInEx/config/advize.PlantEasily.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/advize.PlantEasily.cfg",
-      "sha256": "6d369406c037ac06c2ddb60de2b3741c3f0d273225f3c5ed426b9b2779d06c95"
+      "sha256": "e7b581bf5faa36444cea8505f8af42146f47dfdafc8a3bd60ef29888828edd18"
     },
     {
       "path": "BepInEx/config/advize.PlantEverything.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/advize.PlantEverything.cfg",
-      "sha256": "f3920296460c7c0dde1fe9fc57d0fa667a944cfc2013a500177047c2651ad2db"
+      "sha256": "48e901e169d16013a3b39a697a1b8e09a17082e2c212bfb166185543bad673c0"
     },
     {
       "path": "BepInEx/config/blacks7ar.BeeKeeper.cfg",
@@ -541,7 +496,7 @@
     {
       "path": "BepInEx/config/blacks7ar.LazyVikings.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/blacks7ar.LazyVikings.cfg",
-      "sha256": "747f87785b1578918be34e83e192becf085a353d2de13e0923c345c2c7d55286"
+      "sha256": "5a2fef0cc93f805ac9dcb72923b9b6a9fa543fcc52754d6f7159bbcbd56725df"
     },
     {
       "path": "BepInEx/config/com.andres.reviveallies.cfg",
@@ -551,12 +506,12 @@
     {
       "path": "BepInEx/config/goldenrevolver.quick_stack_store.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/goldenrevolver.quick_stack_store.cfg",
-      "sha256": "2cef00fd04877ea65c6d78fea0b594ee0932b5a7de45b1148ac41cb1a104f020"
+      "sha256": "723a4b1b0fc7ee2afd427117f12bc246357c478ced1c756dca7766efee20c39b"
     },
     {
       "path": "BepInEx/config/marcopogo.PlanBuild.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/marcopogo.PlanBuild.cfg",
-      "sha256": "406ec04ccadf912a442e9a85e1dc8210d86c3720bd46933f0ac654317ad13446"
+      "sha256": "8587fb5442f277c9ba179e4ee81101fbee50d55ee734f4c5d65defd3ed7c5049"
     },
     {
       "path": "BepInEx/config/org.bepinex.plugins.blacksmithing.cfg",
@@ -571,12 +526,12 @@
     {
       "path": "BepInEx/config/org.bepinex.plugins.cooking.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/org.bepinex.plugins.cooking.cfg",
-      "sha256": "e58dcd54eec573215bcaf6a07ecc9646cd40bde57f2bc7ffa4f8a59755cfba60"
+      "sha256": "0f3577efbde75c0cd41e1f101aa9d402b9ee1fbb28d8b51c6a8d76de23efe596"
     },
     {
       "path": "BepInEx/config/org.bepinex.plugins.creaturelevelcontrol.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/org.bepinex.plugins.creaturelevelcontrol.cfg",
-      "sha256": "861a7f8b3aec01685434d4c918a0f0ac5a20d82098020b61040bae8c68bb1f1d"
+      "sha256": "1a7af9dc7218bed155efc6cc64a08fe89807b2c20e8fc5033a37457feff55e5e"
     },
     {
       "path": "BepInEx/config/org.bepinex.plugins.dualwield.cfg",
@@ -586,7 +541,7 @@
     {
       "path": "BepInEx/config/org.bepinex.plugins.evasion.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/org.bepinex.plugins.evasion.cfg",
-      "sha256": "10acd3fff0a093d5f1173a4d2c4becea94aa0ea35fc3e296bd65179631d60dfd"
+      "sha256": "5004528056eb87d6265e8a24e596b28c5e3864a71ccfe287b143db633aba1116"
     },
     {
       "path": "BepInEx/config/org.bepinex.plugins.exploration.cfg",
@@ -621,7 +576,7 @@
     {
       "path": "BepInEx/config/org.bepinex.plugins.passivepowers.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/org.bepinex.plugins.passivepowers.cfg",
-      "sha256": "4c5200cec68bffb1e4b353c8679b0c87400f78acc2801e913e51c7a2cf1e6137"
+      "sha256": "a3f9e4342a24c023dc142b5d446dd04c66b56af6b1ce2acb340e6ed044b19509"
     },
     {
       "path": "BepInEx/config/org.bepinex.plugins.targetportal.cfg",
@@ -631,22 +586,22 @@
     {
       "path": "BepInEx/config/org.bepinex.plugins.tenacity.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/org.bepinex.plugins.tenacity.cfg",
-      "sha256": "0a8683c33b7a3890f2210defe8198e9dba474736c75ff1652df92a88185e2713"
+      "sha256": "6c536f9a34880bad17a273ae9f0fd006e2fb7f5e3b9921fbc1aa75eb835b83e2"
     },
     {
       "path": "BepInEx/config/randyknapp.mods.epicloot.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/randyknapp.mods.epicloot.cfg",
-      "sha256": "a781a817c74579383627e973255039c217b4570505d068ea47dec4006ad8b8f7"
+      "sha256": "0ef836b37572837875519b78387dc629ff1f5587ca6a9e9ff90373ab9d33f266"
     },
     {
       "path": "BepInEx/config/randyknapp.mods.equipmentandquickslots.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/randyknapp.mods.equipmentandquickslots.cfg",
-      "sha256": "987522b65ca1f4725219610e3c44d76521c7c9f488c7da063444b2c811499ded"
+      "sha256": "5ab4367116b8ff84476169640da7f08cbe8aacf5668d999daa94cc687caf3140"
     },
     {
       "path": "BepInEx/config/randyknapp.mods.minimalstatuseffects.cfg",
       "url": "https://raw.githubusercontent.com/KemaneWright/valheim-pack/main/configs/randyknapp.mods.minimalstatuseffects.cfg",
-      "sha256": "e5f3b84a7e93497a6e73043ecd89c3576f5e5fb8e4e9a892dfa1ed2bec0a724a"
+      "sha256": "f46264bdf52fe6fd56c01aac77f27daf68bef0fb116719bbff798ef64348645a"
     },
     {
       "path": "BepInEx/config/shudnal.ConditionalConfigSync/ConditionalConfigSync.Debug.cfg",

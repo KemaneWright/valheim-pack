@@ -1,0 +1,60 @@
+{
+  "TargetFile": "enchantcosts.json",
+  "Author": "Midgard",
+  "Patches": [
+    {
+      "Path": "$.EnchantCosts[*].Cost[?(@.Item == 'RunestoneMagic')]",
+      "Action": "Remove",
+      "Require": true
+    },
+    {
+      "Path": "$.EnchantCosts[*].Cost[?(@.Item == 'RunestoneRare')]",
+      "Action": "Remove",
+      "Require": true
+    },
+    {
+      "Path": "$.EnchantCosts[*].Cost[?(@.Item == 'RunestoneEpic')]",
+      "Action": "Remove",
+      "Require": true
+    },
+    {
+      "Path": "$.EnchantCosts[*].Cost[?(@.Item == 'RunestoneLegendary')]",
+      "Action": "Remove",
+      "Require": true
+    },
+    {
+      "Path": "$.EnchantCosts[*].Cost[?(@.Item == 'RunestoneMythic')]",
+      "Action": "Remove",
+      "Require": true
+    },
+    {
+      "Path": "$.EnchantCosts[*].Cost[?(@.Item == 'RunestoneAncient')]",
+      "Action": "Remove",
+      "Require": true
+    },
+    {
+      "Path": "$.EnchantCosts[*].Cost[*].Amount",
+      "Action": "Overwrite",
+      "Value": 2,
+      "Require": true
+    },
+    {
+      "Path": "$.DisenchantProducts[?(@.IsMagic == true && @.ItemTypes[0] == 'OneHandedWeapon')].Products[*].Amount",
+      "Action": "Overwrite",
+      "Value": 2,
+      "Require": true
+    },
+    {
+      "Path": "$.DisenchantProducts[?(@.IsMagic == true && @.ItemTypes[0] == 'Shield')].Products[*].Amount",
+      "Action": "Overwrite",
+      "Value": 2,
+      "Require": true
+    },
+    {
+      "Path": "$.ReAugmentCosts[*].Amount",
+      "Action": "Overwrite",
+      "Value": 50,
+      "Require": true
+    }
+  ]
+}

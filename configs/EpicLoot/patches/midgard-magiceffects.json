@@ -1,0 +1,300 @@
+{
+  "TargetFile": "magiceffects.json",
+  "Author": "Midgard",
+  "Patches": [
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'AddCarryWeight')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'AddCrafterSkills')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'AddFishingSkill')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'AddPickaxesSkill')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'AutoMead')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'AvoidDamageTakenLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'CoinHoarder')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'Comfortable')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'DecreaseForsakenCooldown')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'DecreaseMeadCooldown')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'FreeBuild')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'Glowing')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'HeadHunter')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'IncreaseHeatResistance')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'IncreaseMiningDrop')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'IncreaseTreeDrop')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'Indestructible')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'InstantMead')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'LifeStealLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'Luck')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyArmorLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyAttackSpeedLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyBlockPowerLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyBuildDistance')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyDamageLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyDiscoveryRadius')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyDurability')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyEitrRegenLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyHealthRegenLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyMovementSpeedLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyNoise')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyParryLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyPickupRange')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyStaminaRegenLowHealth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ModifyWispRange')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'QuickLearner')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'ReduceWeight')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'Riches')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'Warmth')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'Waterproof')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    },
+    {
+      "Path": "$.MagicItemEffects[?(@.Type == 'Weightless')].Requirements",
+      "Action": "Add",
+      "PropertyName": "NoRoll",
+      "Value": true,
+      "Require": true
+    }
+  ]
+}
